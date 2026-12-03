@@ -6,7 +6,6 @@ Takes orders over WhatsApp for a small business and hands off to a person in Cha
 
 **Status:** checkpoints 1 to 5 of the roadmap are merged to `main`. Open: three manual checks with a real phone, and the production deploy, which lives in a separate private repo.
 
-<!-- capture: Chatwoot (local), conversation of the fictional "Imprenta Ejemplo": customer asks for 500 tarjetas, bot summary, internal note after a price question; 1200 px wide, under 1 MB -->
 
 ## The problem
 
